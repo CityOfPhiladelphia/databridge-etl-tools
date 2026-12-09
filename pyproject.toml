@@ -36,7 +36,7 @@ dependencies = [
     "jmespath",
     "moto",
     "mock",
-    "petl",
+    "petl<1.8.0",
     "pyrestcli",
     "python-dateutil",
     "pyproj",
